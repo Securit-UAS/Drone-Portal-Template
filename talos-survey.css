@@ -1,0 +1,33 @@
+
+/* TALOS Survey shared visual standard v1 */
+:root{--pad:clamp(16px,2.2vw,36px)}
+body{font:14px/1.5 Inter,system-ui,-apple-system,sans-serif}
+main,.app>.intro,.app>.planner-selector,.app>.stage,.app>.control-panel,.app>.survey-access{width:calc(100% - 2 * var(--pad));max-width:2400px;margin-inline:auto}
+main{width:100%;max-width:calc(2400px + 2 * var(--pad))}
+header,.top{padding:14px var(--pad);background:#0e1621;min-height:100px}
+.logo,.securit-logo{width:177px;max-width:48vw;height:auto}
+.brand-sub,header .eyebrow{font-size:11px;color:#84cde2;letter-spacing:.13em;text-transform:uppercase}
+.securit-logo-group{align-items:flex-start;gap:3px}
+.intro,.app>.intro{padding:20px 0 14px;margin-inline:var(--pad);width:auto}
+.selector,.planner-selector,.app>.planner-selector{padding:0 0 14px;margin:0 var(--pad);width:auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.app>.intro,.app>.planner-selector{margin-inline:auto;width:calc(100% - 2 * var(--pad))}
+.intro h1,h1{font-size:clamp(24px,2.2vw,38px);font-weight:750;line-height:1.15;margin:0 0 5px}
+.intro p{font-size:14px;color:var(--muted);margin:0}
+.stage,.app>.stage{height:clamp(370px,64dvh,900px);min-height:0;border-radius:15px}
+.stage:fullscreen,.app>.stage:fullscreen{width:100vw;max-width:none;height:100dvh;margin:0;border:0;border-radius:0}
+.controls,.control-panel,.app>.control-panel{background:transparent;padding:14px 0;gap:9px;margin-inline:var(--pad);width:auto;border-bottom:1px solid var(--edge)}
+.app>.control-panel{margin-inline:auto;width:calc(100% - 2 * var(--pad))}
+.cards,.survey-access,.app>.survey-access{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-block:15px}
+.card,.access-card{background:#102331;border:1px solid #2e4d60;border-radius:12px;padding:19px;gap:10px}
+.card h2,.access-card h2{font-size:16px;margin:0}
+.card p,.access-card p{color:#a1afbf;font-size:12px;line-height:1.55}
+button,.action,.access-card a,.planner-link{font:600 12px system-ui;min-height:38px;padding:10px 14px;border:1px solid #476273;border-radius:9px;background:#192e3b;color:#edf3f8;text-decoration:none;transition:background-color .2s,border-color .2s,box-shadow .2s,transform .2s}
+button.primary,.primary,.planner-link{background:#16485c;border-color:#3c8298}
+.planner-link{margin-left:auto}
+button:hover:not(:disabled),.action:hover:not(.disabled),.access-card a:hover,.planner-link:hover{background:#43232b;border-color:#ff4c5b;box-shadow:0 0 0 1px #ff4c5b55,0 0 13px #ff263f88,0 0 26px #ff263f44;transform:translateY(-1px)}
+button:focus-visible,.action:focus-visible,.access-card a:focus-visible,.planner-link:focus-visible{outline:2px solid #ff6571;outline-offset:3px}
+footer,.foot{padding:15px var(--pad) 23px;color:#8193a4;font-size:11px}
+@media(min-width:2472px){main{max-width:2472px}.app>.intro,.app>.planner-selector{max-width:2400px}}
+@media(max-width:900px){.cards,.survey-access,.app>.survey-access{grid-template-columns:1fr}}
+@media(max-width:640px){.stage,.app>.stage{height:56dvh;min-height:280px}.hint,.badge,.label{display:none}.planner-link{margin-left:0}.intro h1{font-size:25px}}
+@media(prefers-reduced-motion:reduce){button,.action,.access-card a,.planner-link{transition:none}button:hover:not(:disabled),.action:hover:not(.disabled),.access-card a:hover,.planner-link:hover{transform:none}}
