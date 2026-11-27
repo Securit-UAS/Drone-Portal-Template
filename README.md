@@ -1,0 +1,2 @@
+# TALOS Survey Portal
+Client-neutral starting point. Copy the approved SecurIT logo to assets/securit-logo.png. Configure project details and survey entries in config.js, upload model parts and deliverables, and provide a site-specific V2 planner URL when available. The template contains no client survey assets or share links. The CSS defines the common visual standard. Test model loading, camera controls, downloads and planner on deployment.
